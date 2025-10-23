@@ -1,0 +1,17 @@
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\bin\Debug\net8.0\VibeWorkspace.Infrastructure.deps.json
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\bin\Debug\net8.0\VibeWorkspace.Infrastructure.runtimeconfig.json
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\bin\Debug\net8.0\VibeWorkspace.Infrastructure.dll
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\bin\Debug\net8.0\VibeWorkspace.Infrastructure.pdb
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\bin\Debug\net8.0\VibeWorkspace.Core.dll
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\bin\Debug\net8.0\VibeWorkspace.Core.pdb
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.AssemblyInfo.cs
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWork.AA672AB0.Up2Date
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.dll
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\refint\VibeWorkspace.Infrastructure.dll
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.pdb
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\VibeWorkspace.Infrastructure.genruntimeconfig.cache
+C:\Users\ezzmo\Desktop\Vibe Workspace\backend\VibeWorkspace.Infrastructure\obj\Debug\net8.0\ref\VibeWorkspace.Infrastructure.dll
