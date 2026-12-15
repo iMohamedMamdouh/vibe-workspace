@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Infrastructure;
 using VibeWorkspace.Core.Models;
 
 namespace VibeWorkspace.Infrastructure.Data;
@@ -17,6 +18,19 @@ public class VibeWorkspaceDbContext : DbContext
     public DbSet<Settings> Settings { get; set; }
     public DbSet<Expense> Expenses { get; set; }
     public DbSet<ExpenseCategory> ExpenseCategories { get; set; }
+
+    protected override void ConfigureConventions(ModelConfigurationBuilder configurationBuilder)
+    {
+        base.ConfigureConventions(configurationBuilder);
+
+        // SQLite has no native decimal type, and EF Core cannot run SUM/ORDER BY/comparisons
+        // on decimals stored as text. Store money values as REAL there; amounts have 2 decimals,
+        // so double precision is more than enough.
+        if (Database.IsSqlite())
+        {
+            configurationBuilder.Properties<decimal>().HaveConversion<double>();
+        }
+    }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -133,4 +147,15 @@ public class VibeWorkspaceDbContext : DbContext
                   .OnDelete(DeleteBehavior.Restrict);
         });
     }
+}
+
+/// <summary>
+/// The model differs per database provider (see ConfigureConventions), so the cached model
+/// must be keyed by provider too: the app can open SQLite and MySQL contexts in one run
+/// (one-time import of old MySQL data).
+/// </summary>
+public class ProviderAwareModelCacheKeyFactory : IModelCacheKeyFactory
+{
+    public object Create(DbContext context, bool designTime)
+        => (context.GetType(), context.Database.ProviderName, designTime);
 }

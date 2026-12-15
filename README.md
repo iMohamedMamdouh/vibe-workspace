@@ -75,7 +75,26 @@ The application features a modern, cozy design with:
 - Password management
 - System information
 
-## 🚀 Getting Started
+## ⚡ Run without installing anything (recommended)
+
+The app now uses a local **SQLite** database file by default, so no MySQL server is needed.
+
+1. Download the `VibeWorkspace-Windows` package (built by the *Build Windows app* GitHub Action, or locally with `./scripts/build-windows-app.sh`).
+2. Unzip it anywhere and double-click `VibeWorkspace.API.exe`. The browser opens at `http://localhost:5000`. Keep the black window open while using the app; closing it stops the app.
+
+### Where is the data?
+- Database: `Documents\VibeWorkspace\vibeworkspace.db` (outside the app folder, so updating or deleting the app never touches it).
+- Backups: `Documents\VibeWorkspace\Backups\` — one on every start and one every 24 hours; the newest 60 are kept.
+- To change the folder (e.g. to a OneDrive/Google Drive folder for off-PC copies), set `Database:DataFolder` in `appsettings.json`.
+- To restore a backup: close the app, replace `vibeworkspace.db` with the backup file (renamed to `vibeworkspace.db`), start the app.
+
+### Moving existing data from MySQL (one time)
+Put the old MySQL connection string in `appsettings.json` → `Database:ImportFromMySql`, with MySQL running, and start the app once. All records are copied with their IDs. The import only runs while the local database is empty; afterwards clear the setting.
+
+### Keep using MySQL instead
+Set `Database:Provider` to `MySql` and fill `ConnectionStrings:DefaultConnection`.
+
+## 🚀 Getting Started (development)
 
 ### Prerequisites
 

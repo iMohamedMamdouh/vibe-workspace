@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+dist/
+frontend/build/
+backend/VibeWorkspace.API/wwwroot/
+node_modules/
+
+# Local database files (if a custom DataFolder inside the repo is used)
+*.db
+*.db-shm
+*.db-wal
